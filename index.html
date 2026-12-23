@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | Student Developer</title>
+<link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+  <nav class="container">
+    <a href="#home" class="logo">My<span>Portfolio.</span></a>
+
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <div>
+      <span class="tag">WELCOME TO MY PORTFOLIO</span>
+      <h1>Hello, I'm <span>Kanchan Dhar</span><br>Student Developer.</h1>
+      <p>
+        I am a Computer Science student passionate about web development,
+        programming and creating useful digital experiences.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn primary">Explore My Work ↗</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="profile-box">
+      <div class="profile-circle">KD</div>
+      <h3>Kanchan Dhar</h3>
+      <p>Computer Science Student</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-heading">
+      <h2>About <span>Me</span></h2>
+      <p>Get to know me better</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>Who Am I?</h3>
+        <p>
+          I am a Computer Science and Technology student interested in
+          learning new technologies and developing my programming skills.
+          I enjoy solving problems and building creative projects.
+        </p>
+        <p>
+          My current focus is on HTML, CSS, JavaScript and the fundamentals
+          of front-end development.
+        </p>
+      </div>
+
+      <div class="info-card">
+        <div class="info-item">
+          <small>Name</small>
+          <strong>Kanchan Dhar</strong>
+        </div>
+        <div class="info-item">
+          <small>Education</small>
+          <strong>Diploma in CST</strong>
+        </div>
+        <div class="info-item">
+          <small>Department</small>
+          <strong>Computer Science</strong>
+        </div>
+        <div class="info-item">
+          <small>Interest</small>
+          <strong>Web Development</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-heading">
+      <h2>My <span>Skills</span></h2>
+      <p>Technologies I am learning and working with</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill">
+        <div class="symbol">🌐</div>
+        <h3>HTML5</h3>
+      </div>
+
+      <div class="skill">
+        <div class="symbol">🎨</div>
+        <h3>CSS3</h3>
+      </div>
+
+      <div class="skill">
+        <div class="symbol">⚡</div>
+        <h3>JavaScript</h3>
+      </div>
+
+      <div class="skill">
+        <div class="symbol">⚛️</div>
+        <h3>React Basics</h3>
+      </div>
+
+      <div class="skill">
+        <div class="symbol">💻</div>
+        <h3>C Programming</h3>
+      </div>
+
+      <div class="skill">
+        <div class="symbol">🐍</div>
+        <h3>Python</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-heading">
+      <h2>My <span>Projects</span></h2>
+      <p>A selection of my academic and practice projects</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="html">HTML/CSS</button>
+      <button class="filter-btn" data-filter="javascript">JavaScript</button>
+      <button class="filter-btn" data-filter="react">React</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project" data-category="html">
+        <div class="project-art">👤</div>
+        <div class="project-info">
+          <span class="project-type">HTML / CSS</span>
+          <h3>Profile Card</h3>
+          <p>A personal profile card displaying basic information and a clean user interface.</p>
+        </div>
+      </article>
+
+      <article class="project" data-category="javascript">
+  <div class="project-art">🧮</div>
+  <div class="project-info">
+    <span class="project-type">JavaScript</span>
+    <h3>Calculator</h3>
+    <p>A basic calculator that performs arithmetic operations using JavaScript.</p>
+    <a href="calculator.html" target="_blank" class="project-link">Open Calculator ↗</a>
+  </div>
+</article>
+
+      <article class="project" data-category="react">
+        <div class="project-art">🛍️</div>
+        <div class="project-info">
+          <span class="project-type">React</span>
+          <h3>Product Card</h3>
+          <p>A product showcase card created as a React basics practice project.</p>
+        </div>
+      </article>
+
+      <article class="project" data-category="html">
+        <div class="project-art">🌟</div>
+        <div class="project-info">
+          <span class="project-type">HTML / CSS / JS</span>
+          <h3>Student Portfolio</h3>
+          <p>A responsive personal website with interactive sections and project filtering.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Contact <span>Me</span></h2>
+      <p>Have a question? Send me a message</p>
+    </div>
+
+    <form class="contact-box" id="contactForm">
+      <div class="form-group">
+        <label for="name">Your name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Your email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" placeholder="Write your message..." required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message →</button>
+      <p id="form-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Designed &amp; Built by Kanchan Dhar</p>
+  <p>© 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
